@@ -170,16 +170,22 @@ export function DocumentUploadPanel({
         <p className="text-sm text-slate-200 font-medium">
           Drag and drop your file here
         </p>
+        {selectedFile &&(
+        <p className="text-red-500 text-lg font-bold">
+          Make sure your document is correct
+        </p>
+        )}
         <p className="text-xs text-slate-400 mt-1 mb-4">
           or select a file from your device ({ALLOWED_FILE_TYPE_LABELS})
         </p>
+        
         <button
           type="button"
           disabled={state === "uploading" || state === "success" || hasStaleSubmission}
           onClick={() => inputRef.current?.click()}
-          className="px-4 py-2 rounded-lg bg-[#143d46] hover:bg-[#1a4f5b] text-cyan-200 text-xs font-semibold transition-colors disabled:opacity-50"
+          className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xl font-bold transition-colors disabled:opacity-50"
         >
-          Browse files
+          Select Your Document
         </button>
       </div>
 

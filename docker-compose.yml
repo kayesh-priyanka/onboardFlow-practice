@@ -1,4 +1,4 @@
-name: onboardflow
+name: onboardflow-practice
 
 services:
   db:
